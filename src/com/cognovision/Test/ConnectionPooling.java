@@ -15,7 +15,7 @@ public class ConnectionPooling {
 		String user = "scott";
 		String pwd = "tiger";
 
-//		Class.forName(driver); // not necessary
+//		Class.forName(driver); // not necessarry
 		ds.setURL(jdbc_url);
 		ds.setUser(user);
 		ds.setPassword(pwd);
